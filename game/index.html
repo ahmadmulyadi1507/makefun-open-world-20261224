@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasemen Vale — Kurir Senja Pesisir</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #14202b;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #wrap {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(1200px 600px at 70% 10%, #3b5a6b 0%, #14202b 60%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    background: #79a86b;
+    cursor: pointer;
+    touch-action: none;
+  }
+  .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Kasemen Vale, an open world courier game. Walk or ride a motorbike between coastal landmarks and finish five delivery tasks before sunset."></canvas>
+</div>
+<p class="sr">
+  Controls: W A S D or arrow keys walk, Shift runs, E talks and mounts the
+  motorbike, M opens the map, P pauses, N mutes sound, R restarts.
+  Hold the mouse button to walk toward the pointer.
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
